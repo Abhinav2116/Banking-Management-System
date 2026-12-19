@@ -1,0 +1,15 @@
+
+# React
+frontend/node_modules/
+frontend/dist/
+
+# Java / Spring Boot
+backend/target/
+
+# IDE files
+.settings/
+.project
+.classpath
+
+# Sensitive configuration
+.env
